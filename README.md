@@ -132,6 +132,7 @@ A curated list of awesome Deep Reinforcement Learning resources.
 - [Stanford osim-rl](https://github.com/stanfordnmbl/osim-rl) - Reinforcement learning environments with musculoskeletal models.
 - [Unity ML-Agents Toolkit](https://github.com/Unity-Technologies/ml-agents) - Unity Machine Learning Agents Toolkit.
 - [UnityObstableTower](https://github.com/Unity-Technologies/obstacle-tower-env) - A procedurally generated environment consisting of multiple floors to be solved by a learning agent.
+- [Victris Arena](https://github.com/Victris-AI/victris-arena-sdk/tree/main/python) - Gymnasium and PettingZoo environments for a 1v1 bot fighting game that runs the same match code as a live ranked ladder, where trained policies can play rated matches.
 - [VizDoom](https://github.com/mwydmuch/ViZDoom) - Doom-based AI Research Platform for Reinforcement Learning from Raw Visual Information.
 - [RLCard](https://github.com/datamllab/rlcard/) - A research platform for reinforcement learning in card games.
 - [DouZero](https://github.com/kwai/DouZero/) - A research platform for reinforcement learning in DouDizhu (Chinese poker).
