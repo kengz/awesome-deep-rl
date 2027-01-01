@@ -77,6 +77,7 @@ A curated list of awesome Deep Reinforcement Learning resources.
 - [BTGym](https://github.com/Kismuz/btgym) - Scalable event-driven RL-friendly backtesting library. Build on top of Backtrader with OpenAI Gym environment API.
 - [Carla](https://github.com/carla-simulator/carla) - Open-source simulator for autonomous driving research.
 - [CuLE](https://github.com/NVlabs/cule) - A CUDA port of the Atari Learning Environment (ALE).
+- [DECOY](https://github.com/HATS-ICT/decoy) - A PettingZoo-compatible multi-agent simulator that abstracts Counter-Strike: Global Offensive into waypoint-level movement decisions.
 - [Deepdrive](https://github.com/deepdrive/deepdrive) - End-to-end simulation for self-driving cars.
 - [DeepMind AndroidEnv](https://github.com/deepmind/android_env) - A library for doing RL research on Android devices.
 - [DeepMind DM Control](https://github.com/deepmind/dm_control) - The DeepMind Control Suite and Package.
